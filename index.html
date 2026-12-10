@@ -666,12 +666,21 @@
       <div class="project-header">
         <div class="project-icon">📋</div>
         <div>
+<<<<<<< HEAD
           <h3>Sistema Integral para Centro Infantil</h3>
           <div class="project-year">2023</div>
         </div>
       </div>
       <div class="project-body">
         <p>Plataforma de gestión para centros infantiles que centraliza inscripciones, seguimiento académico y de peso, y generación de boletas de pago.</p>
+=======
+          <h3>Sistema de Asistencia & Notas</h3>
+          <div class="project-year">2025</div>
+        </div>
+      </div>
+      <div class="project-body">
+        <p>Sistema web para control de asistencia escolar y registro de notas con generación automática de boletines en PDF.</p>
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
         <div class="project-footer">
           <div class="project-stack">
             <span class="tag">PHP</span>
@@ -689,6 +698,7 @@
       <div class="project-header">
         <div class="project-icon">🔐</div>
         <div>
+<<<<<<< HEAD
           <h3>Sistema Kárdex Estudiantil (Unidad Educativa)</h3>
           <div class="project-year">2025 — 2026</div>
         </div>
@@ -699,6 +709,18 @@
           <div class="project-stack">
             <span class="tag">PHP</span>
             <span class="tag">FPDF</span>
+=======
+          <h3>Control de Acceso RFID + ESP32</h3>
+          <div class="project-year">2023 — 2025</div>
+        </div>
+      </div>
+      <div class="project-body">
+        <p>Prototipo IoT de control de acceso con lector RFID MFRC522 y ESP32, conectado a base de datos en la nube y servidor local.</p>
+        <div class="project-footer">
+          <div class="project-stack">
+            <span class="tag">ESP32</span>
+            <span class="tag">RFID</span>
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
             <span class="tag">MySQL</span>
           </div>
           <div class="project-link-icon">↗</div>
@@ -885,6 +907,7 @@
 <div class="modal-backdrop" id="modal-asistencia" onclick="closeModalOutside(event, 'modal-asistencia')">
   <div class="modal">
     <button class="modal-close" onclick="closeModal('modal-asistencia')">✕</button>
+<<<<<<< HEAD
     <div class="modal-title">Sistema Integral para Centro Infantil</div>
     <div class="modal-year">2025 · Proyecto independiente</div>
     <p class="modal-desc">Sistema web integral para centros infantiles con gestión de matrículas, registro de calificaciones, control de peso y emisión de boletas de pago.</p>
@@ -892,6 +915,15 @@
       <ul>
         <li>Backend en PHP con patrón MVC y acceso a datos con PDO.</li>
         <li>Base de datos MySQL con relaciones alumnos–inscripción–calificaciones.</li>
+=======
+    <div class="modal-title">📋 Sistema de Asistencia & Notas</div>
+    <div class="modal-year">📅 2025 · Proyecto independiente</div>
+    <p class="modal-desc">Sistema web completo para la gestión escolar: control de asistencia diaria del alumnado, registro y cálculo de calificaciones por periodo, y generación automática de boletines de rendimiento en formato PDF listos para imprimir.</p>
+    <div class="modal-stack modal-highlights">
+      <ul>
+        <li>Backend en PHP con patrón MVC y acceso a datos con PDO.</li>
+        <li>Base de datos MySQL con relaciones alumnos–materias–notas.</li>
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
         <li>Generación de boletines PDF con la librería FPDF.</li>
         <li>Panel de administración con roles (director, docente, auxiliar).</li>
         <li>Interfaz responsive con JavaScript y CSS3.</li>
@@ -899,7 +931,11 @@
     </div>
     <!-- Busca tu modal existente con id="modal-asistencia" y agrega este botón dentro -->
     <div class="modal-actions" style="margin-top: 24px; display: flex; justify-content: flex-end; gap: 12px;">
+<<<<<<< HEAD
   <a href="https://basilio322.github.io/sistemacentro/"
+=======
+  <a href="https://basilio322.github.io/sistemacentro/" 
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
      target="_blank" 
      rel="noopener noreferrer" 
      class="btn-ver-proyecto">
@@ -919,6 +955,7 @@
 <div class="modal-backdrop" id="modal-rfid" onclick="closeModalOutside(event, 'modal-rfid')">
   <div class="modal">
     <button class="modal-close" onclick="closeModal('modal-rfid')">✕</button>
+<<<<<<< HEAD
     <div class="modal-title">Sistema Kárdex Estudiantil (Unidad Educativa)</div>
     <div class="modal-year">2025–2026</div>
     <p class="modal-desc">Kárdex digital para unidades educativas enfocado en el seguimiento de conducta estudiantil, inasistencias, entrega de tareas y uso del uniforme.</p>
@@ -933,6 +970,22 @@
     </div>
     <div class="modal-actions" style="margin-top: 24px; display: flex; justify-content: flex-end; gap: 12px;">
   <a href="https://basilio322.github.io/sistemaKardex/"
+=======
+    <div class="modal-title">🔐 Control de Acceso RFID + ESP32</div>
+    <div class="modal-year">📅 2023–2025 · Prototipo IoT</div>
+    <p class="modal-desc">Sistema de control de acceso físico basado en ESP32 y lector RFID MFRC522. Al acercar una tarjeta o llavero RFID, el dispositivo verifica el UID en una base de datos MySQL (nube o servidor local) y activa un relay para abrir la cerradura.</p>
+    <div class="modal-stack modal-highlights">
+      <ul>
+        <li>ESP32 como microcontrolador con Wi-Fi integrado.</li>
+        <li>Lector RFID MFRC522 para tarjetas y llaveros Mifare.</li>
+        <li>Servidor web empotrado en el ESP32 para configuración.</li>
+        <li>Base de datos MySQL en la nube (registro de accesos con timestamp).</li>
+        <li>Relay para control de cerradura eléctrica.</li>
+      </ul>
+    </div>
+    <div class="modal-actions" style="margin-top: 24px; display: flex; justify-content: flex-end; gap: 12px;">
+  <a href="https://basilio322.github.io/portafolioPrueba/" 
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
      target="_blank" 
      rel="noopener noreferrer" 
      class="btn-ver-proyecto">
@@ -941,8 +994,13 @@
     </div>
     <div style="margin-top:1.2rem">
       <div class="modal-stack">
+<<<<<<< HEAD
         <span class="tag">PHP</span><span class="tag">MySQL</span>
         <span class="tag">FPDF</span><span class="tag">JavaScript</span><span class="tag">CSS3</span>
+=======
+        <span class="tag">ESP32</span><span class="tag">RFID MFRC522</span>
+        <span class="tag">MySQL</span><span class="tag">PHP</span><span class="tag">Relay</span>
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
       </div>
     </div>
   </div>
@@ -952,8 +1010,13 @@
 <div class="modal-backdrop" id="modal-domotica" onclick="closeModalOutside(event, 'modal-domotica')">
   <div class="modal">
     <button class="modal-close" onclick="closeModal('modal-domotica')">✕</button>
+<<<<<<< HEAD
     <div class="modal-title">Domótica Educativa con ESP32</div>
     <div class="modal-year">2024–2026 · Proyecto educativo</div>
+=======
+    <div class="modal-title">🏠 Domótica Educativa con ESP32</div>
+    <div class="modal-year">📅 2024–2026 · Proyecto educativo</div>
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
     <p class="modal-desc">Proyectos de robótica y domótica desarrollados con estudiantes del área técnica. Se integraron sensores de temperatura/humedad, ultrasonido para detección de distancia, y control de actuadores vía interfaz web alojada en el propio ESP32.</p>
     <div class="modal-stack modal-highlights">
       <ul>
@@ -965,7 +1028,11 @@
       </ul>
     </div>
     <div class="modal-actions" style="margin-top: 24px; display: flex; justify-content: flex-end; gap: 12px;">
+<<<<<<< HEAD
   <a href="" 
+=======
+  <a href="https://basilio322.github.io/portafolioPrueba/" 
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
      target="_blank" 
      rel="noopener noreferrer" 
      class="btn-ver-proyecto">
@@ -985,8 +1052,13 @@
 <div class="modal-backdrop" id="modal-webapp" onclick="closeModalOutside(event, 'modal-webapp')">
   <div class="modal">
     <button class="modal-close" onclick="closeModal('modal-webapp')">✕</button>
+<<<<<<< HEAD
     <div class="modal-title">Aplicaciones Web a Medida</div>
     <div class="modal-year">2023–2026 · Desarrollo independiente</div>
+=======
+    <div class="modal-title">🌐 Aplicaciones Web a Medida</div>
+    <div class="modal-year">📅 2023–2026 · Desarrollo independiente</div>
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
     <p class="modal-desc">Desarrollo de sistemas web institucionales para clientes de La Paz y El Alto: sistemas de inventario, registro de usuarios, paneles de control con gráficas y exportación de datos.</p>
     <div class="modal-stack modal-highlights">
       <ul>
@@ -998,7 +1070,11 @@
       </ul>
     </div>
     <div class="modal-actions" style="margin-top: 24px; display: flex; justify-content: flex-end; gap: 12px;">
+<<<<<<< HEAD
   <a href=" " 
+=======
+  <a href="https://basilio322.github.io/portafolioPrueba/" 
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
      target="_blank" 
      rel="noopener noreferrer" 
      class="btn-ver-proyecto">
@@ -1018,8 +1094,13 @@
 <div class="modal-backdrop" id="modal-lab" onclick="closeModalOutside(event, 'modal-lab')">
   <div class="modal">
     <button class="modal-close" onclick="closeModal('modal-lab')">✕</button>
+<<<<<<< HEAD
     <div class="modal-title">Gestión del Laboratorio Escolar</div>
     <div class="modal-year">2024–2026 · UE Técnico Humanístico "Santiago I"</div>
+=======
+    <div class="modal-title">🖥️ Gestión del Laboratorio Escolar</div>
+    <div class="modal-year">📅 2024–2026 · UE Técnico Humanístico "Santiago I"</div>
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
     <p class="modal-desc">Administración integral del laboratorio de computación durante tres gestiones consecutivas: mantenimiento de equipos, red, plan curricular y atención a docentes y estudiantes.</p>
     <div class="modal-stack modal-highlights">
       <ul>
@@ -1031,7 +1112,11 @@
       </ul>
     </div>
     <div class="modal-actions" style="margin-top: 24px; display: flex; justify-content: flex-end; gap: 12px;">
+<<<<<<< HEAD
   <a href="" 
+=======
+  <a href="https://basilio322.github.io/portafolioPrueba/" 
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
      target="_blank" 
      rel="noopener noreferrer" 
      class="btn-ver-proyecto">
@@ -1051,8 +1136,13 @@
 <div class="modal-backdrop" id="modal-ia" onclick="closeModalOutside(event, 'modal-ia')">
   <div class="modal">
     <button class="modal-close" onclick="closeModal('modal-ia')">✕</button>
+<<<<<<< HEAD
     <div class="modal-title">IA Aplicada a la Educación</div>
     <div class="modal-year">2025–2026 · Proyecto pedagógico</div>
+=======
+    <div class="modal-title">🤖 IA Aplicada a la Educación</div>
+    <div class="modal-year">📅 2025–2026 · Proyecto pedagógico</div>
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
     <p class="modal-desc">Integración práctica de herramientas de inteligencia artificial generativa en el aula: apoyo a la enseñanza de lógica de programación, creación de materiales visuales y desarrollo de software asistido por IA.</p>
     <div class="modal-stack modal-highlights">
       <ul>
@@ -1064,7 +1154,11 @@
       </ul>
     </div>
     <div class="modal-actions" style="margin-top: 24px; display: flex; justify-content: flex-end; gap: 12px;">
+<<<<<<< HEAD
   <a href=" " 
+=======
+  <a href="https://yotube.com" 
+>>>>>>> a352bf1e0ec4d0cbe692859fa878d97551f5280d
      target="_blank" 
      rel="noopener noreferrer" 
      class="btn-ver-proyecto">
